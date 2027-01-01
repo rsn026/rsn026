@@ -1,7 +1,6 @@
 <div align="center">
 
-### 𝟷𝟶𝟶𝟶𝟶𝟶𝟶𝟷 𝟶𝟷𝟶𝟶𝟶𝟶𝟷𝟶 𝟶𝟶𝟷𝟶𝟶𝟷𝟶𝟶 𝟶𝟶𝟶𝟷𝟷𝟶𝟶𝟶
-
+### `10000001 01000010 00100100 00011000`
 Computer Engineering student.
 
 `C` · `C++` · `Python` · `C#`  
