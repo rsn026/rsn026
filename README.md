@@ -1,7 +1,8 @@
 <div align="center">
 
 ### `10000001 01000010 00100100 00011000`
-Computer Engineering student.
+
+Computer Engineering & 42 student.
 
 `C` · `C++` · `Python` · `C#`  
 <sub>linux · networking · cloud</sub>
