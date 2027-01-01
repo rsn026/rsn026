@@ -1,8 +1,8 @@
 <div align="center">
 
-# 1010
+### 𝟷𝟶𝟶𝟶𝟶𝟶𝟶𝟷 𝟶𝟷𝟶𝟶𝟶𝟶𝟷𝟶 𝟶𝟶𝟷𝟶𝟶𝟷𝟶𝟶 𝟶𝟶𝟶𝟷𝟷𝟶𝟶𝟶
 
-Computer Engineering & 42 Irbid student.
+Computer Engineering student.
 
 `C` · `C++` · `Python` · `C#`  
 <sub>linux · networking · cloud</sub>
